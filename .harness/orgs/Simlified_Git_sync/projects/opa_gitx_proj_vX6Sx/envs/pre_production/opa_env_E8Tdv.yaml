@@ -1,0 +1,8 @@
+environment:
+  name: opa_env_E8Tdv
+  identifier: opa_env_E8Tdv
+  description: ""
+  tags: {}
+  type: PreProduction
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_vX6Sx

@@ -1,0 +1,13 @@
+infrastructureDefinition:
+  name: allowed_infra_NJ9Se
+  identifier: allowed_infra_NJ9Se
+  environmentRef: opa_mix_env_iL9j9
+  deploymentType: Kubernetes
+  type: KubernetesDirect
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_vX6Sx
+  spec:
+    connectorRef: account.github_ha2_pilot_connector
+    namespace: default
+    releaseName: release-<+INFRA_KEY_SHORT_ID>
+  allowSimultaneousDeployments: false

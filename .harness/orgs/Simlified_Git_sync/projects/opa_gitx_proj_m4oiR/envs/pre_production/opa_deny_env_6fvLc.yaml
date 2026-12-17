@@ -1,0 +1,8 @@
+environment:
+  name: opa_deny_env_6fvLc
+  identifier: opa_deny_env_6fvLc
+  description: ""
+  tags: {}
+  type: PreProduction
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_m4oiR

@@ -1,0 +1,8 @@
+environment:
+  name: opa_blocked_env_e6u3R
+  identifier: opa_blocked_env_e6u3R
+  description: ""
+  tags: {}
+  type: PreProduction
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_m4oiR

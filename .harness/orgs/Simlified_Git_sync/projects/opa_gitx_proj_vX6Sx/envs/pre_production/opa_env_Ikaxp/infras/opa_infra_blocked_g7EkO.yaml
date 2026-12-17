@@ -1,0 +1,13 @@
+infrastructureDefinition:
+  name: opa_infra_blocked_g7EkO
+  identifier: opa_infra_blocked_g7EkO
+  environmentRef: opa_env_Ikaxp
+  deploymentType: Kubernetes
+  type: KubernetesDirect
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_vX6Sx
+  spec:
+    connectorRef: account.github_ha2_pilot_connector
+    namespace: default
+    releaseName: release-<+INFRA_KEY_SHORT_ID>
+  allowSimultaneousDeployments: false

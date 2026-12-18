@@ -1,0 +1,18 @@
+template:
+  name: step_tpl_valid_batch_e5pjV
+  identifier: step_tpl_valid_batch_e5pjV
+  versionLabel: v1_AKmKa
+  type: Step
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: SimplifiedGitSync_Do_Not_Delete
+  spec:
+    timeout: 1d
+    type: HarnessApproval
+    spec:
+      approvalMessage: Auto-created step template
+      includePipelineExecutionHistory: true
+      approvers:
+        minimumCount: 1
+        disallowPipelineExecutor: false
+        userGroups: <+input>
+      approverInputs: []

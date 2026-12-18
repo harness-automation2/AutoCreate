@@ -1,0 +1,8 @@
+environment:
+  name: opa_ovr_ok_env_A3NPa
+  identifier: opa_ovr_ok_env_A3NPa
+  description: ""
+  tags: {}
+  type: PreProduction
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_GZBrv

@@ -1,0 +1,8 @@
+environment:
+  name: opa_ovr_deny_env_D6bPU
+  identifier: opa_ovr_deny_env_D6bPU
+  description: ""
+  tags: {}
+  type: PreProduction
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_2ji8C

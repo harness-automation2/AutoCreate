@@ -1,0 +1,13 @@
+infrastructureDefinition:
+  name: restricted_infra_7okWw
+  identifier: restricted_infra_7okWw
+  environmentRef: opa_mix_env_xGGsZ
+  deploymentType: Kubernetes
+  type: KubernetesDirect
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_kzZTh
+  spec:
+    connectorRef: account.github_harnessautomation2_http_delegate_connector
+    namespace: default
+    releaseName: release-<+INFRA_KEY_SHORT_ID>
+  allowSimultaneousDeployments: false

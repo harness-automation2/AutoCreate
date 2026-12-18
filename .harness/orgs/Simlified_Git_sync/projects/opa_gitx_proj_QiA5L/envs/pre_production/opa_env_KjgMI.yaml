@@ -1,0 +1,8 @@
+environment:
+  name: opa_env_KjgMI
+  identifier: opa_env_KjgMI
+  description: ""
+  tags: {}
+  type: PreProduction
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_QiA5L

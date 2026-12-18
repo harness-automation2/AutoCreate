@@ -1,0 +1,19 @@
+trigger:
+  name: rt_autocreate_SyV8FM
+  identifier: rt_autocreate_SyV8FM
+  enabled: false
+  description: ''
+  tags: {
+    }
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: SimplifiedGitSync_Do_Not_Delete
+  pipelineIdentifier: rtp_autocreate_kYDStg
+  source:
+    type: Webhook
+    spec:
+      type: Custom
+      spec:
+        payloadConditions: [
+          ]
+        headerConditions: [
+          ]

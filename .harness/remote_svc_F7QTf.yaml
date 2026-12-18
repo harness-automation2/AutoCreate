@@ -1,0 +1,10 @@
+service:
+  name: remote_svc_F7QTf
+  identifier: remote_svc_F7QTf
+  orgIdentifier: $orgIdentifier
+  projectIdentifier: $projectIdentifier
+  serviceDefinition:
+    spec:
+      release:
+        name: <+input>
+    type: Kubernetes

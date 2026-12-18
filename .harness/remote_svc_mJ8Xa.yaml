@@ -1,0 +1,10 @@
+service:
+  name: remote_svc_mJ8Xa
+  identifier: remote_svc_mJ8Xa
+  orgIdentifier: $orgIdentifier
+  projectIdentifier: $projectIdentifier
+  serviceDefinition:
+    spec:
+      release:
+        name: <+input>
+    type: Kubernetes

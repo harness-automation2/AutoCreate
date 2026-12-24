@@ -1,0 +1,19 @@
+trigger:
+  name: rt_wrongpath_fW0d77
+  identifier: rt_wrongpath_fW0d77
+  enabled: true
+  description: ''
+  tags: {
+    }
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: SimplifiedGitSync_Do_Not_Delete
+  pipelineIdentifier: rtp_wrongpath_o8u101
+  source:
+    type: Webhook
+    spec:
+      type: Custom
+      spec:
+        payloadConditions: [
+          ]
+        headerConditions: [
+          ]

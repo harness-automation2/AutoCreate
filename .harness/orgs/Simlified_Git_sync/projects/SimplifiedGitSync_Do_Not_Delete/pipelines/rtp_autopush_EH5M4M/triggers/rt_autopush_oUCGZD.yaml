@@ -1,0 +1,45 @@
+trigger:
+  name: rt_autopush_oUCGZD
+  identifier: rt_autopush_oUCGZD
+  enabled: false
+  tags: {
+    }
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: SimplifiedGitSync_Do_Not_Delete
+  pipelineIdentifier: rtp_autopush_EH5M4M
+  source:
+    type: Webhook
+    spec:
+      type: Github
+      spec:
+        type: Push
+        spec:
+          connectorRef: account.github_harnessautomation2_http_delegate_connector
+          autoAbortPreviousExecutions: false
+          payloadConditions:
+          - key: changedFiles
+            operator: Equals
+            value: .harness/orgs/Simlified_Git_sync/projects/SimplifiedGitSync_Do_Not_Delete/pipelines/rtp_autopush_EH5M4M/triggers/rt_autopush_oUCGZD.yaml
+          headerConditions: [
+            ]
+          repoName: AutoCreate
+          actions: [
+            ]
+  inputYaml: |
+    pipeline:
+      identifier: rtp_autopush_EH5M4M
+      stages:
+        - stage:
+            identifier: s1
+            type: Custom
+            spec:
+              execution:
+                steps:
+                  - step:
+                      identifier: ShellScript_1
+                      type: ShellScript
+                      spec:
+                        source:
+                          type: Inline
+                          spec:
+                            script: echo fired by trigger

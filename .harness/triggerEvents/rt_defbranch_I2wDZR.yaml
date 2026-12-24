@@ -1,0 +1,45 @@
+trigger:
+  name: rt_defbranch_I2wDZR
+  identifier: rt_defbranch_I2wDZR
+  enabled: true
+  tags: {
+    }
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: SimplifiedGitSync_Do_Not_Delete
+  pipelineIdentifier: rtp_defbranch_OLqZeo
+  source:
+    type: Webhook
+    spec:
+      type: Github
+      spec:
+        type: Push
+        spec:
+          connectorRef: account.github_harnessautomation2_http_delegate_connector
+          autoAbortPreviousExecutions: false
+          payloadConditions:
+          - key: changedFiles
+            operator: Equals
+            value: .harness/triggerEvents/rt_defbranch_I2wDZR.marker
+          headerConditions: [
+            ]
+          repoName: AutoCreate
+          actions: [
+            ]
+  inputYaml: |
+    pipeline:
+      identifier: rtp_defbranch_OLqZeo
+      stages:
+        - stage:
+            identifier: s1
+            type: Custom
+            spec:
+              execution:
+                steps:
+                  - step:
+                      identifier: ShellScript_1
+                      type: ShellScript
+                      spec:
+                        source:
+                          type: Inline
+                          spec:
+                            script: echo fired by trigger
